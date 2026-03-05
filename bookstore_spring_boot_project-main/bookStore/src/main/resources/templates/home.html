@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Book Store</title>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+
+        <a class="navbar-brand fw-bold" href="#">📚 Book Store</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="available_books">Available Books</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="my_books">My Books</a>
+                </li>
+
+            </ul>
+
+            <div>
+                <a class="btn btn-success" href="book_register">+ Register New Book</a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- Main Content -->
+<div class="container text-center my-5">
+
+    <h1 class="fw-bold">Welcome to Our Online Book Store 📖</h1>
+
+    <p class="lead mt-4">
+        Discover a world of knowledge, imagination, and inspiration.
+        Our bookstore allows you to explore a wide collection of books
+        from different genres including technology, fiction, education,
+        and self-development.
+    </p>
+
+    <p>
+        Browse available books, manage your personal book collection,
+        and easily register new books. Whether you are a passionate reader
+        or a curious learner, our bookstore platform makes managing books
+        simple and enjoyable.
+    </p>
+
+    <div class="mt-4">
+        <a href="available_books" class="btn btn-primary me-2">Browse Books</a>
+        <a href="book_register" class="btn btn-warning">Add New Book</a>
+    </div>
+
+    <div class="mt-5">
+        <img src="/images/bg.png" class="img-fluid rounded shadow" width="400px"/>
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+    © 2026 Book Store | Built with Spring Boot
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
